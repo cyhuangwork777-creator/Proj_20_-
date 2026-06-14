@@ -1,0 +1,6 @@
+/* App custom micro-interactions */
+.dragging {
+  opacity: 0.4;
+  transform: scale(0.98);
+  transition: transform 0.2s, opacity 0.2s;
+}
